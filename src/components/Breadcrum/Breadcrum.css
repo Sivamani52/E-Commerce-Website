@@ -1,0 +1,50 @@
+
+.breadcrum {
+    width: 90%;
+    max-width: 1300px;
+    margin: 30px auto;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    color: #5e5e5e;
+    font-size: 16px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.breadcrum img {
+    width: 10px;
+    height: 10px;
+    object-fit: contain;
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+    .breadcrum {
+        width: 95%;
+        font-size: 14px;
+        gap: 8px;
+    }
+
+    .breadcrum img {
+        width: 8px;
+        height: 8px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+    .breadcrum {
+        font-size: 13px;
+        gap: 6px;
+        margin: 20px auto;
+    }
+
+    .breadcrum img {
+        width: 7px;
+        height: 7px;
+    }
+}

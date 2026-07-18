@@ -1,0 +1,125 @@
+.login-signup {
+    width: 100%;
+    min-height: 100vh;
+    background: #fce3fe;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+    box-sizing: border-box;
+}
+
+.login-signup-container {
+    width: 100%;
+    max-width: 500px;
+    background: #fff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.login-signup-container h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #171717;
+    font-size: 36px;
+}
+
+.login-signup-fields {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.login-signup-fields input {
+    height: 55px;
+    padding: 0 18px;
+    border: 1px solid #d0d0d0;
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.login-signup-fields input:focus {
+    border-color: #ff4141;
+}
+
+.login-signup-container button {
+    width: 100%;
+    height: 55px;
+    margin-top: 30px;
+    background: #ff4141;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-signup-container button:hover {
+    background: #e63939;
+}
+
+.login-signup-login {
+    text-align: center;
+    margin-top: 20px;
+    color: #666;
+}
+
+.login-signup-login span {
+    color: #ff4141;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.login-signup-agree {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.login-signup-agree input {
+    margin-top: 4px;
+}
+
+.login-signup-agree p {
+    font-size: 14px;
+    color: #666;
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+    .login-signup-container {
+        padding: 30px;
+    }
+
+    .login-signup-container h1 {
+        font-size: 30px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+    .login-signup {
+        padding: 20px;
+    }
+
+    .login-signup-container {
+        padding: 25px 20px;
+    }
+
+    .login-signup-container h1 {
+        font-size: 26px;
+    }
+
+    .login-signup-fields input,
+    .login-signup-container button {
+        height: 50px;
+    }
+}
