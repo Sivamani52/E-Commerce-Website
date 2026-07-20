@@ -1,10 +1,15 @@
-import React from "react";
+import React, { useContext } from "react";
 import "./ProductDisplay.css";
 
 import star_icon from "../../assets/Frontend_Assets/star_icon.png";
 import star_dull_icon from "../../assets/Frontend_Assets/star_dull_icon.png";
+import { ShopContext } from "../../Context/ShopContext";
 
 function ProductDisplay({ product }) {
+
+   
+     const {addToCart}=useContext(ShopContext);
+
   return (
     <div className="productdisplay">
       <div className="productdisplay-left">
@@ -62,7 +67,7 @@ function ProductDisplay({ product }) {
           </div>
         </div>
 
-        <button>ADD TO CART</button>
+        <button onClick={()=>(addToCart(product.id))}>ADD TO CART</button>
 
         <p className="productdisplay-category">
           <span>Category :</span> Women, T-Shirt
