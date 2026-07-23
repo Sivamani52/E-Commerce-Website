@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Dependencies
 node_modules/
 
@@ -13,11 +14,16 @@ build/
 out/
 
 # Logs
+=======
+# Logs
+logs
+>>>>>>> a762489ee887570057caaf18807547d32512a84d
 *.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
+<<<<<<< HEAD
 
 # Cache
 .cache/
@@ -37,3 +43,22 @@ Thumbs.db
 # Editor settings
 .vscode/
 .idea/
+=======
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+>>>>>>> a762489ee887570057caaf18807547d32512a84d

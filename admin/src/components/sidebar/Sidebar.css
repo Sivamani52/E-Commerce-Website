@@ -1,0 +1,168 @@
+/* =========================
+   Sidebar
+========================= */
+
+.sidebar {
+  position: fixed;
+  top: 70px;
+  left: 0;
+  width: 240px;
+  height: calc(100vh - 70px);
+  padding: 25px 15px;
+  background-color: #ffffff;
+  border-right: 1px solid #e5e7eb;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.04);
+  z-index: 999;
+  overflow-y: auto;
+}
+
+/* Remove Link Default Style */
+.sidebar a {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  margin-bottom: 8px;
+}
+
+/* Sidebar Item */
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+  padding: 13px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* Icon */
+.sidebar-item img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* Text */
+.sidebar-item p {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 500;
+  color: #4b5563;
+  white-space: nowrap;
+}
+
+/* Hover Effect */
+.sidebar-item:hover {
+  background-color: #f3f4f6;
+  transform: translateX(3px);
+}
+
+.sidebar-item:hover p {
+  color: #111827;
+}
+
+/* Active Link */
+.sidebar a.active .sidebar-item {
+  background-color: #111827;
+}
+
+.sidebar a.active .sidebar-item p {
+  color: #ffffff;
+}
+
+
+/* =========================
+   Scrollbar
+========================= */
+
+.sidebar::-webkit-scrollbar {
+  width: 5px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background-color: #d1d5db;
+  border-radius: 10px;
+}
+
+
+/* =========================
+   Tablet
+========================= */
+
+@media (max-width: 900px) {
+  .sidebar {
+    width: 210px;
+    padding: 20px 12px;
+  }
+
+  .sidebar-item {
+    padding: 12px;
+    gap: 12px;
+  }
+
+  .sidebar-item img {
+    width: 22px;
+    height: 22px;
+  }
+
+  .sidebar-item p {
+    font-size: 14px;
+  }
+}
+
+
+/* =========================
+   Mobile
+========================= */
+
+@media (max-width: 600px) {
+  .sidebar {
+    width: 70px;
+    padding: 20px 10px;
+  }
+
+  .sidebar-item {
+    justify-content: center;
+    padding: 13px 8px;
+  }
+
+  .sidebar-item img {
+    width: 24px;
+    height: 24px;
+  }
+
+  .sidebar-item p {
+    display: none;
+  }
+
+  .sidebar-item:hover {
+    transform: none;
+  }
+}
+
+
+/* =========================
+   Small Mobile
+========================= */
+
+@media (max-width: 400px) {
+  .sidebar {
+    width: 60px;
+    padding: 15px 8px;
+  }
+
+  .sidebar-item {
+    padding: 12px 5px;
+  }
+
+  .sidebar-item img {
+    width: 22px;
+    height: 22px;
+  }
+}

@@ -1,0 +1,190 @@
+/* =========================
+   Add Product Page
+========================= */
+
+.add-product {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+/* Page Title */
+.add-product h1 {
+  margin-bottom: 25px;
+  font-size: 28px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+
+/* =========================
+   Form Container
+========================= */
+
+.add-product-form {
+  width: 100%;
+  padding: 30px;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+
+/* =========================
+   Form Group
+========================= */
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+}
+
+#file-input {
+  display: none;
+}
+
+.upload-area {
+  display: inline-block;
+  cursor: pointer;
+}
+
+.upload-area img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+}
+
+
+/* =========================
+   Input & Select
+========================= */
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  height: 45px;
+  padding: 0 14px;
+  font-size: 14px;
+  color: #1f2937;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.form-group input::placeholder {
+  color: #9ca3af;
+}
+
+
+/* Focus Effect */
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+
+/* =========================
+   Add Product Button
+========================= */
+
+.add-product-btn {
+  width: 180px;
+  height: 45px;
+  margin-top: 5px;
+  border: none;
+  border-radius: 7px;
+  background-color: #111827;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.add-product-btn:hover {
+  background-color: #374151;
+  transform: translateY(-1px);
+}
+
+.add-product-btn:active {
+  transform: translateY(0);
+}
+
+
+/* =========================
+   Tablet
+========================= */
+
+@media (max-width: 900px) {
+  .add-product {
+    max-width: 100%;
+  }
+
+  .add-product-form {
+    padding: 25px;
+  }
+}
+
+
+/* =========================
+   Mobile
+========================= */
+
+@media (max-width: 600px) {
+  .add-product {
+    padding: 5px;
+  }
+
+  .add-product h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .add-product-form {
+    padding: 20px;
+    border-radius: 10px;
+  }
+
+  .form-group {
+    margin-bottom: 17px;
+  }
+
+  .add-product-btn {
+    width: 100%;
+  }
+}
+
+
+/* =========================
+   Small Mobile
+========================= */
+
+@media (max-width: 400px) {
+  .add-product-form {
+    padding: 15px;
+  }
+
+  .add-product h1 {
+    font-size: 22px;
+  }
+
+  .form-group input,
+  .form-group select {
+    height: 42px;
+    font-size: 13px;
+  }
+}

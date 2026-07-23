@@ -135,7 +135,7 @@ app.post("/removeproduct",async (req,res)=>
 
 // showing all products
 
-app.get("/allproducts",async (req,res)=>
+app.get("/listproducts",async (req,res)=>
 {
       let products=await Product.find({});
       console.log("All products fetched");
