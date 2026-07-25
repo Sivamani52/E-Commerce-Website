@@ -14,7 +14,7 @@ function Admin() {
 
        <Routes>
           <Route path='/addproduct' element={<AddProduct/>}></Route>
-          <Route path='/listproduct' element={<ListProduct/>}></Route>
+          <Route path='/listproducts' element={<ListProduct/>}></Route>
        </Routes>
 
     </div>

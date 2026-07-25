@@ -94,7 +94,7 @@ const Product=mongoose.model("Product",{
 
 // creating api for uploading image into database
 
-app.post("/addproduct",async(req,res)=>
+app.post("/listproduct",async(req,res)=>
 {
 
     

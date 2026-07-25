@@ -1,0 +1,148 @@
+
+/* Main container */
+.list-product {
+  width: 100%;
+  padding: 30px;
+  box-sizing: border-box;
+  background-color: #f8f9fa;
+}
+
+/* Header row */
+.list-product-header {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 1.2fr 0.7fr;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 20px;
+  background-color: #ffffff;
+  border-radius: 8px 8px 0 0;
+  font-weight: 600;
+  color: #333;
+  margin-left:10px;
+  font-size: 16px;
+}
+
+/* Horizontal line */
+hr {
+  border: none;
+  border-top: 1px solid #e5e5e5;
+  margin: 0;
+}
+
+/* Products container */
+.allProducts {
+  width: 100%;
+}
+
+/* Individual product row */
+.list-product-item {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 1.2fr 0.7fr;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 20px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #eeeeee;
+  margin-left:20px;
+  transition: background-color 0.2s ease;
+}
+
+/* Hover effect */
+.list-product-item:hover {
+  background-color: #f7f9fc;
+}
+
+/* Product text */
+.list-product-item p {
+  margin: 0;
+  color: #333;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* Product image */
+.list-product-image {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  border-radius: 6px;
+  border: 1px solid #eeeeee;
+  padding: 4px;
+  background-color: #fff;
+}
+
+/* Remove icon */
+.list-product-remove {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+/* Remove icon hover */
+.list-product-remove:hover {
+  transform: scale(1.15);
+}
+
+/* Responsive design for tablets */
+@media (max-width: 900px) {
+
+  .list-product-header,
+  .list-product-item {
+    grid-template-columns: 1.5fr 1fr 1fr 1fr 1fr 0.6fr;
+    gap: 10px;
+    padding: 12px;
+  }
+
+  .list-product-header {
+    font-size: 14px;
+  }
+
+  .list-product-item p {
+    font-size: 14px;
+  }
+
+  .list-product-image {
+    width: 50px;
+    height: 50px;
+  }
+
+  .list-product-remove {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+/* Responsive design for mobile */
+@media (max-width: 600px) {
+
+  .list-product-header {
+    display: none;
+  }
+
+  .list-product-item {
+    display: grid;
+    grid-template-columns: 80px 1fr 30px;
+    gap: 10px;
+    padding: 15px;
+    margin-bottom: 10px;
+    border: 1px solid #eeeeee;
+    border-radius: 8px;
+  }
+
+  .list-product-item p {
+    font-size: 13px;
+  }
+
+  .list-product-image {
+    width: 70px;
+    height: 70px;
+    grid-row: span 2;
+  }
+
+  .list-product-remove {
+    width: 20px;
+    height: 20px;
+  }
+}
